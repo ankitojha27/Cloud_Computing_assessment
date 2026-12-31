@@ -1,5 +1,4 @@
 import { Suspense } from "react";
-import { UserButton } from "@clerk/nextjs";
 import { currentUser } from "@clerk/nextjs/server";
 import { redirect } from "next/navigation";
 
@@ -10,7 +9,6 @@ const css = `
 .photo { width:88px; height:88px; border-radius:50%; border:4px solid #ffc857; object-fit:cover; }
 .banner h1 { font-size:32px; font-weight:700; margin:0; overflow-wrap:anywhere; }
 .banner p { margin:4px 0 0; opacity:.85; }
-.menu { margin-left:auto; }
 .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:16px; }
 .card { background:#fff; border-radius:16px; padding:22px; }
 .card h2 { font-size:18px; font-weight:700; margin:0 0 8px; }
@@ -53,9 +51,6 @@ async function UserInfo() {
         <div>
           <h1>Hello, {name} 👋</h1>
           <p>Good to see you again.</p>
-        </div>
-        <div className="menu">
-          <UserButton />
         </div>
       </header>
 
